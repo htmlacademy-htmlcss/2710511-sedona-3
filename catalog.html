@@ -84,7 +84,7 @@
               </ul>
             </fieldset>
             <fieldset class="catalog-filter-group">
-              <legend class="catalog-filter-title">Тип жилья:</legend>
+              <legend class="catalog-filter-title">Тип Жилья:</legend>
               <ul class="catalog-filter-list">
                 <li class="catalog-filter-item">
                   <label class="control">
@@ -112,7 +112,16 @@
                 <input class="field-price" name="min-price" type="number" value="0">
                 <input class="field-price" name="max-price" type="number" value="9000">
               </div>
-              <input class="range-price" type="range">
+              <div class="range-scale">
+                <div class="range-bar">
+                  <button class="range-toggle price-toggle-min" type="button">
+                    <span class="visually-hidden">Поменять минимальную цену</span>
+                  </button>
+                  <button class="range-toggle price-toggle-max" type="button">
+                    <span class="visually-hidden">Поменять максимальную цену</span>
+                  </button>
+                </div>
+              </div>
             </fieldset>
             <div class="catalog-button-container">
               <button class="button-submit" type="submit">Применить</button>
