@@ -60,9 +60,13 @@ body {
 
 .navigation-logo {
   margin-right: 30px;
+  margin-bottom: -6px;
+  position: relative;
+  z-index: 2;
 }
 
 .navigation-logo img {
+  display: block;
   width: 140px;
   height: 70px;
 }
@@ -143,6 +147,7 @@ body {
 .hero {
   display: flex;
   margin: 0 auto;
+  padding-top: 51px;
   background-color: #000000;
   background-image: url("../images/background/index-background.jpg");
   background-repeat: no-repeat;
