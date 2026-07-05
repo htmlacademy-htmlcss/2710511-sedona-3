@@ -343,6 +343,7 @@ body {
   border-radius: 4px;
   border: 0;
   padding: 0;
+  cursor: pointer;
 }
 
 .subscribe-form {
@@ -383,6 +384,7 @@ body {
   border-top-right-radius: 4px;
   border-bottom-right-radius: 4px;
   box-sizing: border-box;
+  cursor: pointer;
 }
 
 .main-footer {
@@ -595,6 +597,7 @@ body {
   text-transform: uppercase;
   padding: 0;
   margin-bottom: auto;
+  cursor: pointer;
 }
 
 .button-reset {
@@ -606,9 +609,9 @@ body {
   color: inherit;
   background-color: transparent;
   text-transform: uppercase;
-
   border: 0;
   padding: 0;
+  cursor: pointer;
 }
 
 .hotels-catalog {
@@ -735,11 +738,13 @@ body {
 .button-favorite {
   font-family: inherit;
   background-color: #82b3d3;
+  cursor: pointer;
 }
 
 .button-in-favorite {
   font-family: inherit;
   background-color: #7db54f;
+  cursor: pointer;
 }
 
 .hotel-rating {
