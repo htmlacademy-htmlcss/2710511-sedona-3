@@ -621,13 +621,13 @@ body {
 
 .sorting-container {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   margin-top: 50px;
   margin-bottom: 40px;
 }
 
 .hotels-catalog h2 {
-  flex-wrap: wrap;
   font-weight: 700;
   font-size: 30px;
   line-height: 36px;
@@ -652,6 +652,8 @@ body {
 
 .card-view-container {
   display: flex;
+  flex-wrap: wrap;
+  max-width: 160px;
   gap: 8px;
 }
 
@@ -674,11 +676,11 @@ body {
   grid-template-columns: 140px 140px;
   column-gap: 20px;
   row-gap: 16px;
-  height: 438px;
   padding: 20px;
   box-sizing: border-box;
   border: 1px solid #e6e6e6;
   border-radius: 4px;
+  grid-template-rows: min-content 1fr min-content min-content min-content;
 }
 
 .product-card-link {
@@ -782,6 +784,8 @@ body {
   justify-content: center;
   align-items: center;
   border-radius: 4px;
+  padding: 0 10px;
+  box-sizing: border-box;
 }
 
 .pagination-dots {
