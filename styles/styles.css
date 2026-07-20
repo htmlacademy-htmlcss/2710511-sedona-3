@@ -1284,6 +1284,7 @@ body {
 }
 
 .modal-container-close {
+  display: none;
 }
 
 .modal-close-button {
