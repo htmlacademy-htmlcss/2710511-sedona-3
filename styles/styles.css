@@ -59,7 +59,7 @@ body {
 }
 
 .navigation-logo {
-  margin-right: 30px;
+  margin-right: 28px;
   margin-bottom: -6px;
   position: relative;
   z-index: 2;
@@ -144,6 +144,9 @@ body {
 }
 
 .icon-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 44px;
   height: 64px;
   background-image: url("../images/svg/search.svg");
@@ -152,12 +155,27 @@ body {
 }
 
 .icon-favorite {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   position: relative;
   width: 44px;
   height: 64px;
   background-image: url("../images/svg/heart.svg");
   background-repeat: no-repeat;
   background-position: center;
+}
+
+.icon-search:hover,
+.icon-favorite:hover,
+.icon-search:focus,
+.icon-favorite:focus {
+  opacity: 0.6;
+}
+
+.icon-search:active,
+.icon-favorite:active {
+  opacity: 0.3;
 }
 
 .favorite-number {
@@ -202,11 +220,6 @@ body {
 .desired-button:active {
   color: rgba(255, 255, 255, 0.3);
   background-color: #756157;
-}
-
-.desired-button:disabled {
-  color: #ffffff;
-  background-color: #e5e5e5;
 }
 
 .container {
@@ -525,6 +538,8 @@ body {
 .button-search:disabled {
   color: #ffffff;
   background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
 }
 
 .subscribe-form {
@@ -591,6 +606,14 @@ body {
 
 .subscribe-button:disabled {
   background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
+}
+
+.subscribe-input:disabled {
+  background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
 }
 
 .main-footer {
@@ -606,6 +629,7 @@ body {
   padding: 0;
   list-style-type: none;
   flex-wrap: wrap;
+  width: 142px;
 }
 
 .social-item {
@@ -632,7 +656,7 @@ body {
 }
 
 .footer-contact-number {
-  justify-content: center;
+  justify-self: center;
   font-size: 40px;
   line-height: 40px;
   color: #000000;
@@ -702,6 +726,11 @@ body {
   background-position: center;
 }
 
+.breadcrumbs-item:first-child .breadcrumbs-link:hover,
+.breadcrumbs-item:first-child .breadcrumbs-link:focus {
+  opacity: 0.6;
+}
+
 .breadcrumbs-item:first-child::after {
   content: "";
   display: block;
@@ -709,8 +738,8 @@ body {
   height: 20px;
   background-image: url("../images/svg/arrow-breadcrumbs.svg");
   background-repeat: no-repeat;
-  margin-left: 10px;
-  margin-right: 10px;
+  margin-left: 5px;
+  margin-right: 6px;
 }
 
 .breadcrumbs-link {
@@ -774,6 +803,11 @@ body {
   margin-bottom: 15px;
 }
 
+.control {
+  display: flex;
+  align-items: center;
+}
+
 .control:hover {
   opacity: 0.6;
 }
@@ -794,6 +828,7 @@ body {
   height: 20px;
   background-color: #ffffff;
   margin: 0;
+  margin-top: 2px;
   margin-right: 16px;
   border-radius: 4px;
 }
@@ -811,6 +846,7 @@ body {
   height: 20px;
   background-color: #ffffff;
   margin: 0;
+  margin-top: 2px;
   margin-right: 16px;
   border-radius: 20px;
 }
@@ -836,13 +872,18 @@ body {
   background-color: #f2f2f2;
 }
 
+.field-price:disabled {
+  background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
+}
+
 .field-price:hover {
   background-color: #e5e5e5;
 }
 
 .field-price:focus {
   background-color: #e5e5e5;
-  border: 3px solid #83b3d3;
 }
 
 .inputs-price-container {
@@ -851,19 +892,35 @@ body {
   margin-bottom: 44px;
 }
 
+.catalog-filter-label {
+  position: relative;
+  display: flex;
+}
+
+.catalog-filter-text {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #000000;
+  opacity: 0.3;
+  font-size: 18px;
+  line-height: 24px;
+}
+
 .field-price::-webkit-outer-spin-button,
 .field-price::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
 
-.field-price:first-child {
+.catalog-filter-label:first-child .field-price {
   border-top-left-radius: 4px;
   border-bottom-left-radius: 4px;
   margin-right: 2px;
 }
 
-.field-price:last-child {
+.catalog-filter-label:last-child .field-price {
   border-top-right-radius: 4px;
   border-bottom-right-radius: 4px;
 }
@@ -897,7 +954,7 @@ body {
 }
 
 .price-toggle-max {
-  right: -10px;
+  right: -1px;
 }
 
 .catalog-button-container {
@@ -937,6 +994,8 @@ body {
 .button-submit:disabled {
   color: #ffffff;
   background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
 }
 
 .button-reset {
@@ -951,6 +1010,13 @@ body {
   border: 0;
   padding: 0;
   cursor: pointer;
+}
+
+.button-reset:disabled {
+  color: #ffffff;
+  background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
 }
 
 .button-reset:hover {
@@ -994,6 +1060,8 @@ body {
 }
 
 .select-control {
+  -webkit-appearance: none;
+  appearance: none;
   width: 292px;
   height: 49px;
   font-family: inherit;
@@ -1003,8 +1071,11 @@ body {
   background-color: transparent;
   border: 2px solid #e5e5e5;
   border-radius: 4px;
-  padding-left: 20px;
+  padding-left: 18px;
   margin-right: 70px;
+  background-image: url("../images/svg/arrow-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
 }
 
 .select-control:hover,
@@ -1093,13 +1164,19 @@ body {
   row-gap: 16px;
   padding: 20px;
   box-sizing: border-box;
-  border: 1px solid #e6e6e6;
+  outline: 1px solid #e6e6e6;
   border-radius: 4px;
   grid-template-rows: min-content 1fr min-content min-content min-content;
 }
 
 .product-card-link {
   grid-column: 1 / -1;
+  display: block;
+  text-decoration: none;
+}
+
+.product-card-link:hover {
+  opacity: 0.8;
 }
 
 .product-card-img {
@@ -1413,20 +1490,18 @@ body {
 .field-group-date {
   display: flex;
   align-items: flex-start;
-  margin-bottom: 48px;
+  margin-bottom: 23px;
 }
 
 .field-group-date label {
-  display: flex;
-  align-items: center;
   font-family: "PT Sans", sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
-  margin-right: auto;
+  margin-right: 18px;
   width: 119px;
-  height: 48px;
-  padding: 0;
+  padding: 12px 0 0 0;
+  flex-shrink: 0;
 }
 
 .date-input-wrapper {
@@ -1575,7 +1650,7 @@ body {
 }
 
 .tooltip-button {
-  display: flex;
+  display: block;
   justify-content: center;
   align-items: center;
   border: none;
@@ -1583,6 +1658,11 @@ body {
   width: 26px;
   height: 26px;
   background-color: #83b3d3;
+  background-image: url("../images/svg/info.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 0;
+  margin: 0;
 }
 
 .tooltip-text::before {

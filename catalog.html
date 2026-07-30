@@ -29,18 +29,18 @@
           </ul>
           <ul class="header-navigation-list navigation-user">
             <li class="header-navigation-item">
-              <a class="header-navigation-list icon-search">
+              <a class="icon-search" href="#">
                 <span class="visually-hidden">Поиск</span>
               </a>
             </li>
             <li class="header-navigation-item">
-              <a class="header-navigation-list icon-favorite">
+              <a class="icon-favorite" href="#">
                 <span class="visually-hidden">Избранное</span>
                 <span class="favorite-number">12</span>
               </a>
             </li>
           </ul>
-          <a class="header-navigation-list desired-button" href="#">
+          <a class="desired-button" href="#">
             ХОЧУ СЮДА!
           </a>
         </nav>
@@ -110,8 +110,14 @@
             <fieldset class="catalog-filter-group">
               <legend class="catalog-filter-title">Стоимость, ₽:</legend>
               <div class="inputs-price-container">
-                <input class="field-price" name="min-price" type="number" value="0">
-                <input class="field-price" name="max-price" type="number" value="9000">
+                <label class="catalog-filter-label">
+                  <input class="field-price" name="min-price" type="number" value="0">
+                  <span class="catalog-filter-text">от</span>
+                </label>
+                <label class="catalog-filter-label">
+                  <input class="field-price" name="max-price" type="number" value="9000">
+                  <span class="catalog-filter-text">до</span>
+                </label>
               </div>
               <div class="range-scale">
                 <div class="range-bar">
@@ -166,7 +172,7 @@
               <span class="hotel-rating">Рейтинг: 8,5</span>
             </li>
             <li class="hotels-catalog-item">
-              <a class="product-card-link" href="#">
+              <a class="product-card-link" tabindex="-1" href="#">
                 <img class="product-card-img" src="images/villas-at-poco-diablo.jpg" width="300" height="212"
                   alt="Красные скалы под грозовым небом с яркой радугой">
               </a>
@@ -239,7 +245,7 @@
           </p>
           <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
             <label class="visually-hidden" for="email">Ваш email</label>
-            <input class="email-field" type="email" id="email" name="email" placeholder="Ваш e-mail" required>
+            <input class="subscribe-input" type="email" id="email" name="email" placeholder="Ваш e-mail" required>
             <button class="subscribe-button" type="submit">Подписаться</button>
           </form>
         </section>

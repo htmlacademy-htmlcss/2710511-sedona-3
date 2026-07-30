@@ -28,18 +28,18 @@
           </ul>
           <ul class="header-navigation-list navigation-user">
             <li class="header-navigation-item">
-              <a class="header-navigation-list icon-search" href="#">
+              <a class="icon-search" href="#">
                 <span class="visually-hidden">Поиск</span>
               </a>
             </li>
             <li class="header-navigation-item">
-              <a class="header-navigation-list icon-favorite" href="#">
+              <a class="icon-favorite" href="#">
                 <span class="visually-hidden">Избранное</span>
                 <span class="favorite-number">12</span>
               </a>
             </li>
           </ul>
-          <a class="header-navigation-list desired-button" href="#">
+          <a class="desired-button" href="#">
             Хочу сюда!
           </a>
         </nav>
@@ -153,7 +153,7 @@
           </p>
           <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
             <label class="visually-hidden" for="email">Ваш email</label>
-            <input type="email" id="email" name="email" placeholder="Ваш e-mail" required>
+            <input class="subscribe-input" type="email" id="email" name="email" placeholder="Ваш e-mail" required>
             <button class="subscribe-button" type="submit">Подписаться</button>
           </form>
         </section>
@@ -214,7 +214,7 @@
       </footer>
       <div class="modal-container modal-container-close">
         <div class="modal">
-          <button class="modal-close-button">
+          <button class="modal-close-button" type="button">
             <span class="visually-hidden">Закрыть</span>
           </button>
           <section class="modal-content">
@@ -264,6 +264,7 @@
                       viewBox="0 0 20 20">
                       <path fill="currentColor" d="M3 9v2h14V9z" />
                     </svg>
+                    <span class="visually-hidden">Уменьшить количество</span>
                   </button>
                   <input type="number" id="count-adult" name="count-adult" value="2" min="1" required>
                   <button class="number-btn plus" type="button">
@@ -271,15 +272,13 @@
                       viewBox="0 0 20 20">
                       <path fill="currentColor" d="M17 9h-6V3H9v6H3v2h6v6h2v-6h6z" />
                     </svg>
+                    <span class="visually-hidden">Увеличить количество</span>
                   </button>
                 </div>
                 <span class="count-kids">
                   <label for="count-kids">Дети:</label>
                   <span class="tooltip">
                     <button class="tooltip-button" type="button" aria-labelledby="tooltip-detail-count">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 20 20">
-                        <path fill="#fff" fill-rule="evenodd" d="M9 4h2v2H9zm2 12H9V7h2z" clip-rule="evenodd" />
-                      </svg>
                     </button>
                     <span class="tooltip-text" role="tooltip" id="tooltip-detail-count">Укажите количество детей,
                       которые будут с вами, возраст
@@ -293,6 +292,7 @@
                       viewBox="0 0 20 20">
                       <path fill="currentColor" d="M3 9v2h14V9z" />
                     </svg>
+                    <span class="visually-hidden">Уменьшить количество</span>
                   </button>
                   <input type="number" id="count-kids" name="count-kids" value="2" min="0" required>
                   <button class="number-btn plus" type="button">
@@ -300,6 +300,7 @@
                       viewBox="0 0 20 20">
                       <path fill="currentColor" d="M17 9h-6V3H9v6H3v2h6v6h2v-6h6z" />
                     </svg>
+                    <span class="visually-hidden">Увеличить количество</span>
                   </button>
                 </div>
               </div>
