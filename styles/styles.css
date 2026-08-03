@@ -411,10 +411,10 @@ body {
 .item-house h3::before {
   content: "";
   display: block;
-  width: 75px;
-  height: 72px;
+  width: 83px;
+  height: 83px;
   margin: 0 auto;
-  margin-top: 81px;
+  margin-top: 71px;
   margin-bottom: 30px;
   background-image: url("../images/svg/house.svg");
   background-repeat: no-repeat;
@@ -425,10 +425,10 @@ body {
 .item-food h3::before {
   content: "";
   display: block;
-  width: 75px;
-  height: 72px;
+  width: 83px;
+  height: 83px;
   margin: 0 auto;
-  margin-top: 81px;
+  margin-top: 71px;
   margin-bottom: 30px;
   background-image: url("../images/svg/burger.svg");
   background-repeat: no-repeat;
@@ -439,10 +439,10 @@ body {
 .item-souvenirs h3::before {
   content: "";
   display: block;
-  width: 75px;
-  height: 72px;
+  width: 83px;
+  height: 83px;
   margin: 0 auto;
-  margin-top: 81px;
+  margin-top: 71px;
   margin-bottom: 30px;
   background-image: url("../images/svg/gift.svg");
   background-repeat: no-repeat;
@@ -566,8 +566,8 @@ body {
 
 .subscribe-form input:focus {
   background-color: #e5e5e5;
-  border: 3px solid #83b3d3;
-  border-radius: 4px;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
 }
 
 .subscribe-form input::placeholder {
@@ -757,7 +757,7 @@ body {
 .catalog-filter {
   display: flex;
   gap: 70px;
-  height: 160px;
+  min-height: 160px;
 }
 
 .catalog-filter-group {
@@ -784,6 +784,7 @@ body {
   font-size: 20px;
   line-height: 24px;
   margin-bottom: 32px;
+  padding: 0;
 }
 
 .catalog-filter-group:nth-child(3) .catalog-filter-title {
@@ -801,6 +802,10 @@ body {
   line-height: 23px;
   padding: 0;
   margin-bottom: 15px;
+}
+
+.catalog-filter-item:last-child {
+  margin-bottom: 0;
 }
 
 .control {
@@ -1375,6 +1380,8 @@ body {
   justify-content: center;
   align-self: center;
   border-radius: 4px;
+  margin: 0;
+  margin-top: 16px;
 }
 
 .pagination-current {
