@@ -395,7 +395,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: 385px;
+  min-height: 385px;
 }
 
 .advantages-welcome-item h3 {
@@ -517,7 +517,7 @@ body {
   background-color: #756157;
   text-transform: uppercase;
   width: 375px;
-  height: 52px;
+  min-height: 52px;
   margin-bottom: 96px;
   border-radius: 4px;
   border: 0;
@@ -584,7 +584,7 @@ body {
   background-color: #82b3d3;
   text-transform: uppercase;
   width: 232px;
-  height: 52px;
+  min-height: 52px;
   margin: 0;
   padding: 0;
   border: 0;
@@ -826,6 +826,19 @@ body {
   opacity: 0.3;
 }
 
+.control input[type="radio"]:disabled {
+  background-color: #e5e5e5;
+}
+
+.control input[type="checkbox"]:disabled {
+  background-color: #e5e5e5;
+}
+
+.control:has(input:disabled) {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
 .control input[type="checkbox"] {
   appearance: none;
   width: 20px;
@@ -835,6 +848,7 @@ body {
   margin-top: 2px;
   margin-right: 16px;
   border-radius: 4px;
+  flex-shrink: 0;
 }
 
 .catalog-filter-group input[type="checkbox"]:checked {
@@ -852,6 +866,7 @@ body {
   margin-top: 2px;
   margin-right: 16px;
   border-radius: 20px;
+  flex-shrink: 0;
 }
 
 .catalog-filter-group input[type="radio"]:checked {
@@ -973,7 +988,7 @@ body {
   font-size: 16px;
   line-height: 20px;
   width: 192px;
-  height: 36px;
+  min-height: 36px;
   border: 0;
   border-radius: 4px;
   color: inherit;
@@ -1006,7 +1021,7 @@ body {
   font-weight: 700;
   font-size: 16px;
   line-height: 20px;
-  height: 36px;
+  min-height: 36px;
   color: inherit;
   background-color: transparent;
   text-transform: uppercase;
@@ -1016,8 +1031,7 @@ body {
 }
 
 .button-reset:disabled {
-  color: #ffffff;
-  background-color: #e5e5e5;
+  opacity: 0.1;
   cursor: default;
   pointer-events: none;
 }
@@ -1033,10 +1047,6 @@ body {
 
 .button-reset:active {
   color: rgba(255, 255, 255, 0.3);
-}
-
-.button-reset:disabled {
-  opacity: 0.1;
 }
 
 .hotels-catalog {
@@ -1078,6 +1088,7 @@ body {
   background-image: url("../images/svg/arrow-down.svg");
   background-repeat: no-repeat;
   background-position: right 15px center;
+  padding-right: 45px;
 }
 
 .select-control:hover,
@@ -1216,11 +1227,12 @@ body {
   color: #ffffff;
   text-transform: uppercase;
   width: 140px;
-  height: 36px;
+  min-height: 36px;
   text-align: center;
   border: 0;
   border-radius: 4px;
   padding: 0;
+  align-items: center;
 }
 
 .button-info {
@@ -1346,7 +1358,7 @@ body {
   color: #ffffff;
   background-color: #82b3d3;
   min-width: 60px;
-  height: 60px;
+  min-height: 60px;
   text-decoration: none;
   justify-content: center;
   align-items: center;
@@ -1410,9 +1422,6 @@ body {
   font-size: 30px;
   line-height: 36px;
   color: #000000;
-}
-
-.subscribe-catalog h2 {
   text-transform: uppercase;
 }
 
@@ -1472,8 +1481,14 @@ body {
 }
 
 .modal-close-button:active {
-  opacity: 30%;
+  opacity: 0.3;
   background-color: #e6e6e6;
+}
+
+.modal-close-button:disabled {
+  opacity: 0.1;
+  cursor: default;
+  pointer-events: none;
 }
 
 .modal-title {
@@ -1711,7 +1726,7 @@ body {
   text-transform: uppercase;
   border-radius: 10px;
   background-color: #83b3d3;
-  height: 60px;
+  min-height: 60px;
   cursor: pointer;
 }
 
@@ -1723,4 +1738,11 @@ body {
 .find-button:active {
   color: rgba(255, 255, 255, 0.3);
   background-color: #68a2ca;
+}
+
+.find-button:disabled {
+  color: #ffffff;
+  background-color: #e5e5e5;
+  cursor: default;
+  pointer-events: none;
 }
