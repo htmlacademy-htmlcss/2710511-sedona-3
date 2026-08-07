@@ -208,8 +208,9 @@ body {
   width: 160px;
   min-height: 36px;
   margin-right: 0;
+  margin-top: 14px;
   text-align: center;
-  align-self: center;
+  align-self: flex-start;
 }
 
 .desired-button:hover,
@@ -246,7 +247,7 @@ body {
   margin: 0 auto;
   padding-top: 51px;
   padding-bottom: 82px;
-  background-color: #000000;
+  background-color: #d6e4ed;
   background-image: url("../images/background/index-background.jpg");
   background-size: cover;
   background-repeat: no-repeat;
@@ -415,7 +416,7 @@ body {
   height: 83px;
   margin: 0 auto;
   margin-top: 71px;
-  margin-bottom: 30px;
+  margin-bottom: 25px;
   background-image: url("../images/svg/house.svg");
   background-repeat: no-repeat;
   background-position: center;
@@ -429,7 +430,7 @@ body {
   height: 83px;
   margin: 0 auto;
   margin-top: 71px;
-  margin-bottom: 30px;
+  margin-bottom: 25px;
   background-image: url("../images/svg/burger.svg");
   background-repeat: no-repeat;
   background-position: center;
@@ -443,7 +444,7 @@ body {
   height: 83px;
   margin: 0 auto;
   margin-top: 71px;
-  margin-bottom: 30px;
+  margin-bottom: 25px;
   background-image: url("../images/svg/gift.svg");
   background-repeat: no-repeat;
   background-position: center;
@@ -484,7 +485,7 @@ body {
 }
 
 .subscribe {
-  background-color: #000000;
+  background-color: #95adb9;
   background-image: url("../images/background/subscribe-background.jpg");
   background-size: cover;
   color: #ffffff;
@@ -656,11 +657,11 @@ body {
 }
 
 .footer-contact-number {
-  justify-self: center;
   font-size: 40px;
   line-height: 40px;
   color: #000000;
   text-decoration: none;
+  margin-left: 25px;
 }
 
 .footer-contact-number:hover,
@@ -687,7 +688,7 @@ body {
 }
 
 .catalog-filter-bloc {
-  background-color: #000000;
+  background-color: #85afcf;
   color: #ffffff;
   background-image: url("../images/background/filter-background.jpg");
   background-size: cover;
@@ -1442,8 +1443,9 @@ body {
 .modal {
   position: relative;
   margin: auto;
-  padding: 60px 70px;
+  padding: 64px 70px;
   width: 717px;
+  min-height: 576px;
   background-color: #ffffff;
   border-radius: 30px;
   box-sizing: border-box;
@@ -1582,7 +1584,7 @@ body {
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
-  margin-right: 82px;
+  margin-right: 10px;
 }
 
 .field-group-number label[for="count-adult"] {
@@ -1599,7 +1601,7 @@ body {
 }
 
 .adult-wrapper {
-  margin-right: 82px;
+  margin-right: 88px;
 }
 
 .number-btn {
@@ -1662,8 +1664,8 @@ body {
 }
 
 .tooltip {
-  position: absolute;
-  margin-left: 62px;
+  position: relative;
+  margin-right: 46px;
   width: 26px;
   height: 26px;
 }
