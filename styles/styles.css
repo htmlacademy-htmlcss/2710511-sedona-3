@@ -1452,6 +1452,7 @@ body {
 }
 
 .modal-container-close {
+  display: none;
 }
 
 .modal-close-button {
@@ -1711,6 +1712,7 @@ body {
   margin-top: 15px;
   left: 50%;
   transform: translateX(-50%);
+  display: none;
 }
 
 .tooltip-button:hover + .tooltip-text,
