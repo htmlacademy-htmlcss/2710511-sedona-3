@@ -1452,7 +1452,6 @@ body {
 }
 
 .modal-container-close {
-  display: none;
 }
 
 .modal-close-button {
@@ -1549,11 +1548,12 @@ body {
 .date-icon-button {
   position: absolute;
   top: 14px;
-  right: 18px;
+  right: 20px;
   padding: 0;
   border: none;
   background-color: transparent;
   cursor: pointer;
+  opacity: 0.3;
 }
 
 .date-message {
@@ -1703,14 +1703,14 @@ body {
   color: #ffffff;
   font-size: 16px;
   line-height: 20px;
-  padding: 15px 18px 18px 22px;
+  padding: 20px 18px 13px 22px;
   border-radius: 10px;
   width: 256px;
+  min-height: 143px;
   top: 100%;
   margin-top: 15px;
   left: 50%;
   transform: translateX(-50%);
-  display: none;
 }
 
 .tooltip-button:hover + .tooltip-text,
